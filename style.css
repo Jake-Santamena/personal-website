@@ -1,0 +1,254 @@
+/* ===== Jek's Personal Website - style.css ===== */
+/* Simple style: white and light gray, with blue as the main color */
+
+/* ---------- Basics ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #f5f5f5;
+}
+
+/* ---------- Text ---------- */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #1f4fff;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+a {
+  color: #1f4fff;
+}
+
+a:hover {
+  color: #ff6600;
+}
+
+ul, ol {
+  margin-left: 24px;
+  margin-bottom: 12px;
+}
+
+/* ---------- Header and menu ---------- */
+header {
+  background-color: #1f4fff;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+.site-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Flexbox: puts the menu links in one row */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #ffffff;
+  color: #1f4fff;
+}
+
+/* ---------- Page layout ---------- */
+main {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* ---------- Home page ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero img {
+  width: 250px;
+  border-radius: 8px;
+}
+
+.tagline {
+  font-style: italic;
+  color: #1f4fff;
+}
+
+.button {
+  display: inline-block;
+  background-color: #1f4fff;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.button:hover {
+  background-color: #ff6600;
+  color: #ffffff;
+}
+
+/* ---------- Cards and photos (Flexbox) ---------- */
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card-row section {
+  flex: 1 1 250px;
+  margin-bottom: 0;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+figure {
+  max-width: 300px;
+  margin: 0 auto 12px auto;
+}
+
+figure img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #555555;
+  padding-top: 6px;
+}
+
+.food-photo,
+.dream-photo {
+  max-width: 400px;
+}
+
+/* ---------- Table ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #cccccc;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #1f4fff;
+  color: #ffffff;
+}
+
+/* ---------- Bucket list ---------- */
+.bucket-list {
+  list-style: none;
+  margin-left: 0;
+}
+
+/* ---------- Contact form ---------- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input, textarea {
+  padding: 8px;
+  border: 1px solid #999999;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #1f4fff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff6600;
+}
+
+/* ---------- Footer (uses an ID selector) ---------- */
+#site-footer {
+  background-color: #222222;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px;
+  font-size: 0.9rem;
+}
+
+/* ---------- Responsive: smaller screens ---------- */
+@media (max-width: 700px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero img {
+    width: 100%;
+    max-width: 250px;
+  }
+}
